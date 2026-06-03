@@ -1,0 +1,6 @@
+﻿server: "YOUR_SQL_SERVER"
+database: "TEMP_DB"
+username: "YOUR_USERNAME"
+password: "YOUR_PASSWORD"
+driver: "ODBC Driver 17 for SQL Server"
+

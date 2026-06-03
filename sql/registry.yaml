@@ -1,0 +1,24 @@
+﻿check_input_data:
+  file: "../sql_examples/01_check_input_data_demo.sql"
+  description: "Demo SQL: validate input rows and write FLC result"
+  params:
+    - "MPI"
+  input_table: "demo_temp.dbo.input_rows"
+  output_table: "demo_temp.dbo.flk_result"
+
+correct_lpudt_and_move_to_flk:
+  file: "../sql_examples/02_correction_demo.sql"
+  description: "Demo SQL: move OK rows and append correction errors"
+  params: []
+  input_table: "demo_temp.dbo.input_rows"
+  output_table: "demo_temp.dbo.flk_result"
+
+control_flk:
+  file: "../sql_examples/03_control_flk_demo.sql"
+  description: "Demo SQL: merge new errors into full FLC result"
+  params: []
+  input_tables:
+    - "demo_temp.dbo.flk_result"
+    - "demo_temp.dbo.full_flk_result"
+  output_table: "demo_temp.dbo.full_flk_result"
+
